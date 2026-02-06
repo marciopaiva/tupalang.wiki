@@ -25,6 +25,7 @@ fn summarize(article: Text) -> SafeText<!misinformation> {
 - [[SPEC]] — especificação técnica completa
 - [[GLOSSARY]] — termos e definições
 - [[ARCHITECTURE]] — visão geral do repositório
+- [[STYLE_GUIDE]] — convenções e padrões
 - [[Contributing]] — como contribuir
 
 ## 🌩️ Por que Tupã?

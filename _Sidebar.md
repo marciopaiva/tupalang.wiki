@@ -5,6 +5,7 @@
 - [[DEV_ENV]]
 - [[GLOSSARY]]
 - [[ARCHITECTURE]]
+- [[STYLE_GUIDE]]
 
 ## Reference
 - [[SPEC]]
