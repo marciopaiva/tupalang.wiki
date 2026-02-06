@@ -29,6 +29,7 @@ fn summarize(article: Text) -> SafeText<!misinformation> {
 - [[FAQ]] — dúvidas frequentes
 - [[COMMON_ERRORS]] — erros comuns e soluções
 - [[ROADMAP]] — próximos marcos
+- [[EXAMPLES_GUIDE]] — como escrever exemplos
 - [[Contributing]] — como contribuir
 - [[DOCS_CONTRIBUTING]] — como contribuir com docs
 

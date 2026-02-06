@@ -9,6 +9,7 @@
 - [[FAQ]]
 - [[COMMON_ERRORS]]
 - [[ROADMAP]]
+- [[EXAMPLES_GUIDE]]
 
 ## Reference
 - [[SPEC]]
