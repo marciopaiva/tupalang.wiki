@@ -32,6 +32,7 @@ fn summarize(article: Text) -> SafeText<!misinformation> {
 - [[EXAMPLES_GUIDE]] — como escrever exemplos
 - [[SYNTAX_GLOSSARY]] — exemplos mínimos por construção
 - [[TYPES_GLOSSARY]] — tipos básicos e compostos
+- [[ENV_SETUP]] — setup por sistema operacional
 - [[Contributing]] — como contribuir
 - [[DOCS_CONTRIBUTING]] — como contribuir com docs
 

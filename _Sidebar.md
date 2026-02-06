@@ -12,6 +12,7 @@
 - [[EXAMPLES_GUIDE]]
 - [[SYNTAX_GLOSSARY]]
 - [[TYPES_GLOSSARY]]
+- [[ENV_SETUP]]
 
 ## Reference
 - [[SPEC]]
