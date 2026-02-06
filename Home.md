@@ -206,6 +206,7 @@ Tupã é a **primeira linguagem brasileira com ambição global desde Lua** (199
 | [[ERROR_MESSAGES]] | Guia de mensagens de erro |
 | [[GOVERNANCE]] | Governança e RFCs |
 | [[CONTRIBUTING_FAQ]] | FAQ de contribuições |
+| [[ISSUES_GUIDE]] | Guia de issues |
 | [[Contributing]] | Guia para novos contribuidores |
 | [[Examples]] | Casos de uso reais (IA, microserviços, sistemas críticos) |
 
