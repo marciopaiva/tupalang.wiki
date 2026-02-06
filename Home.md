@@ -29,6 +29,7 @@ fn summarize(article: Text) -> SafeText<!misinformation> {
 - [[FAQ]] — dúvidas frequentes
 - [[ROADMAP]] — próximos marcos
 - [[Contributing]] — como contribuir
+- [[DOCS_CONTRIBUTING]] — como contribuir com docs
 
 ## 🌩️ Por que Tupã?
 

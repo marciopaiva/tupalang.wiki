@@ -25,3 +25,4 @@
 ## Contribute
 - [[Contributing]]
 - [[Code-of-Conduct]]
+- [[DOCS_CONTRIBUTING]]
