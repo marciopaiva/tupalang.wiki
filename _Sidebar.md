@@ -13,6 +13,7 @@
 - [[SYNTAX_GLOSSARY]]
 - [[TYPES_GLOSSARY]]
 - [[ENV_SETUP]]
+- [[COMPATIBILITY]]
 
 ## Reference
 - [[SPEC]]

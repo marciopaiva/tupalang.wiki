@@ -33,6 +33,7 @@ fn summarize(article: Text) -> SafeText<!misinformation> {
 - [[SYNTAX_GLOSSARY]] — exemplos mínimos por construção
 - [[TYPES_GLOSSARY]] — tipos básicos e compostos
 - [[ENV_SETUP]] — setup por sistema operacional
+- [[COMPATIBILITY]] — compatibilidade e suporte
 - [[Contributing]] — como contribuir
 - [[DOCS_CONTRIBUTING]] — como contribuir com docs
 
