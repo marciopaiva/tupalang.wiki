@@ -32,3 +32,4 @@
 - [[Code-of-Conduct]]
 - [[DOCS_CONTRIBUTING]]
 - [[TESTING]]
+- [[CI_GUIDE]]

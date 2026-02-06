@@ -196,6 +196,7 @@ Tupã é a **primeira linguagem brasileira com ambição global desde Lua** (199
 | [[RELEASE_CHECKLIST]] | Checklist de release |
 | [[DIAGNOSTICS_GLOSSARY]] | Glossário de diagnósticos |
 | [[TESTING]] | Guia de testes |
+| [[CI_GUIDE]] | Guia de CI |
 | [[Contributing]] | Guia para novos contribuidores |
 | [[Examples]] | Casos de uso reais (IA, microserviços, sistemas críticos) |
 
