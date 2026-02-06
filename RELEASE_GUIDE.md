@@ -6,7 +6,7 @@ Descrever o processo de release com passos claros e repetíveis.
 
 ## Passo a passo
 
-1) Atualize o [[CHANGELOG]].
+1) Atualize o [CHANGELOG](CHANGELOG.md).
 2) Rode a suite de testes:
 
 ```bash

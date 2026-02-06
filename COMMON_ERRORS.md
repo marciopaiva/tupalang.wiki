@@ -26,5 +26,5 @@ Descrever erros frequentes e soluções rápidas.
 
 ## Referências
 
-- [[DIAGNOSTICS_GLOSSARY]]
-- [[FAQ]]
+- [Glossário de Diagnósticos](DIAGNOSTICS_GLOSSARY.md)
+- [FAQ](FAQ.md)

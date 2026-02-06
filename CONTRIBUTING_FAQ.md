@@ -16,7 +16,7 @@ Use `[RFC]` no título da issue.
 `feat/nome-curto` ou `fix/nome-curto`.
 
 ### 4) Quais testes devo rodar?
-Veja [[TESTING]].
+Veja [Guia de Testes](TESTING.md).
 
 ### 5) Posso alterar a SPEC?
 Sim, mas documente o impacto e a motivação.

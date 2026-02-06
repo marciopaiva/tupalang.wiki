@@ -38,7 +38,6 @@ cargo run -p tupa-cli -- parse --format json examples/hello.tp
 
 ## Próximos passos
 
-- [[SPEC]]
-- [[Examples]]
-- [[DEV_ENV]]
-- [[Contributing]]
+- Leia a [SPEC](SPEC.md)
+- Explore os [Exemplos](../examples/README.md)
+- Configure o ambiente em [DEV_ENV](DEV_ENV.md)

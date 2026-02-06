@@ -6,7 +6,7 @@ Garantir consistência e qualidade antes de publicar uma versão.
 
 ## Checklist
 
-- [ ] Atualizar o [[CHANGELOG]]
+- [ ] Atualizar o [CHANGELOG](CHANGELOG.md)
 - [ ] Rodar `cargo test`
 - [ ] Validar exemplos principais em `examples/`
 - [ ] Validar CLI (`lex`, `parse`, `check`)

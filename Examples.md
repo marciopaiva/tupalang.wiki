@@ -8,8 +8,8 @@ Exemplos executáveis para o estado atual do parser e typechecker.
 
 ## Curadoria e playground
 
-- Use esta página para exemplos curados e estáveis.
-- Use a pasta `examples/playground` para testes rápidos e experimentos.
+- Use esta pasta para exemplos curados e estáveis.
+- Use [examples/playground](playground/README.md) para testes rápidos e experimentos.
 
 ## Arquivos
 

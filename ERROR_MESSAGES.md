@@ -29,5 +29,5 @@ error[E1002]: undefined variable 'x'
 
 ## Referências
 
-- [[DIAGNOSTICS_GLOSSARY]]
-- [[DIAGNOSTICS_CHECKLIST]]
+- [Glossário de Diagnósticos](DIAGNOSTICS_GLOSSARY.md)
+- [Diagnostics Checklist](DIAGNOSTICS_CHECKLIST.md)

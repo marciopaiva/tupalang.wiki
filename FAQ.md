@@ -13,19 +13,19 @@ Ainda não. A especificação v0.1 está completa, mas o compilador está em imp
 IA e sistemas críticos com segurança formal, alinhamento e performance previsível.
 
 ### 3) Como contribuo?
-Veja [[Contributing]] e abra uma issue com contexto.
+Veja [CONTRIBUTING.md](../CONTRIBUTING.md) e abra uma issue com contexto.
 
 ### 4) Onde encontro exemplos?
-Na página [[Examples]].
+Na pasta [examples](../examples/README.md).
 
 ### 5) O que são `Safe<T, ...>`?
 Tipos com restrições provadas em *compile-time*, por exemplo `Safe<f64, !nan>`.
 
 ### 6) Como executar o CLI?
-Use `cargo run -p tupa-cli -- <comando>` e consulte [[GETTING_STARTED]].
+Use `cargo run -p tupa-cli -- <comando>` e consulte [docs/GETTING_STARTED.md](GETTING_STARTED.md).
 
 ### 7) Existe roadmap?
-Sim: [[MVP_PLAN]] e [[ADOPTION_PLAN]].
+Sim: [docs/MVP_PLAN.md](MVP_PLAN.md) e [docs/ADOPTION_PLAN.md](ADOPTION_PLAN.md).
 
 ### 8) Posso propor mudanças na spec?
 Sim. Abra uma issue com prefixo `[RFC]`.
