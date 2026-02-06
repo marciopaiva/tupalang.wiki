@@ -24,6 +24,7 @@
  - [[CHANGELOG]]
  - [[RELEASE_CHECKLIST]]
  - [[RELEASE_GUIDE]]
+ - [[VERSIONING]]
 
 ## Design Notes
 - [[DESIGN_NOTES]]
