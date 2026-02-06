@@ -34,6 +34,7 @@ fn summarize(article: Text) -> SafeText<!misinformation> {
 - [[TYPES_GLOSSARY]] — tipos básicos e compostos
 - [[ENV_SETUP]] — setup por sistema operacional
 - [[COMPATIBILITY]] — compatibilidade e suporte
+- [[PROJECT_OVERVIEW]] — visão geral do projeto
 - [[Contributing]] — como contribuir
 - [[DOCS_CONTRIBUTING]] — como contribuir com docs
 

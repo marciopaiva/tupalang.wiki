@@ -14,6 +14,7 @@
 - [[TYPES_GLOSSARY]]
 - [[ENV_SETUP]]
 - [[COMPATIBILITY]]
+- [[PROJECT_OVERVIEW]]
 
 ## Reference
 - [[SPEC]]
