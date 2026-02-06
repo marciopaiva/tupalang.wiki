@@ -6,6 +6,7 @@
 - [[GLOSSARY]]
 - [[ARCHITECTURE]]
 - [[STYLE_GUIDE]]
+- [[FAQ]]
 
 ## Reference
 - [[SPEC]]

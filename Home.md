@@ -26,6 +26,7 @@ fn summarize(article: Text) -> SafeText<!misinformation> {
 - [[GLOSSARY]] — termos e definições
 - [[ARCHITECTURE]] — visão geral do repositório
 - [[STYLE_GUIDE]] — convenções e padrões
+- [[FAQ]] — dúvidas frequentes
 - [[Contributing]] — como contribuir
 
 ## 🌩️ Por que Tupã?
