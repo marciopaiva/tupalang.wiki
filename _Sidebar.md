@@ -7,6 +7,7 @@
 - [[ARCHITECTURE]]
 - [[STYLE_GUIDE]]
 - [[FAQ]]
+- [[COMMON_ERRORS]]
 - [[ROADMAP]]
 
 ## Reference

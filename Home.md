@@ -27,6 +27,7 @@ fn summarize(article: Text) -> SafeText<!misinformation> {
 - [[ARCHITECTURE]] — visão geral do repositório
 - [[STYLE_GUIDE]] — convenções e padrões
 - [[FAQ]] — dúvidas frequentes
+- [[COMMON_ERRORS]] — erros comuns e soluções
 - [[ROADMAP]] — próximos marcos
 - [[Contributing]] — como contribuir
 - [[DOCS_CONTRIBUTING]] — como contribuir com docs
