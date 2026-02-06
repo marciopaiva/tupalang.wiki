@@ -10,6 +10,7 @@
 - [[COMMON_ERRORS]]
 - [[ROADMAP]]
 - [[EXAMPLES_GUIDE]]
+- [[SYNTAX_GLOSSARY]]
 
 ## Reference
 - [[SPEC]]
