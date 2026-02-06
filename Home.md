@@ -24,6 +24,7 @@ fn summarize(article: Text) -> SafeText<!misinformation> {
 - [[DEV_ENV]] — ambiente de desenvolvimento
 - [[SPEC]] — especificação técnica completa
 - [[GLOSSARY]] — termos e definições
+- [[ARCHITECTURE]] — visão geral do repositório
 - [[Contributing]] — como contribuir
 
 ## 🌩️ Por que Tupã?

@@ -4,6 +4,7 @@
 - [[Examples]]
 - [[DEV_ENV]]
 - [[GLOSSARY]]
+- [[ARCHITECTURE]]
 
 ## Reference
 - [[SPEC]]
