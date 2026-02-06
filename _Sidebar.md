@@ -40,3 +40,4 @@
 - [[TESTING]]
 - [[CI_GUIDE]]
 - [[ERROR_MESSAGES]]
+- [[GOVERNANCE]]
