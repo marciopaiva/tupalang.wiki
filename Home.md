@@ -17,6 +17,13 @@ fn summarize(article: Text) -> SafeText<!misinformation> {
 
 ---
 
+## ✅ Comece aqui
+
+- [[Examples]] — casos de uso e exemplos práticos
+- [[DEV_ENV]] — ambiente de desenvolvimento
+- [[SPEC]] — especificação técnica completa
+- [[Contributing]] — como contribuir
+
 ## 🌩️ Por que Tupã?
 
 Na mitologia tupi-guarani, **Tupã** é a divindade do trovão, uma força bruta canalizada com precisão. Assim é nossa linguagem:
@@ -165,13 +172,13 @@ Tupã é a **primeira linguagem brasileira com ambição global desde Lua** (199
 
 | Documento | Descrição |
 |-----------|-----------|
-| [docs/SPEC.md](docs/SPEC.md) | Especificação técnica completa (gramática EBNF) |
-| [docs/MVP_PLAN.md](docs/MVP_PLAN.md) | Plano objetivo do MVP |
-| [docs/ADOPTION_PLAN.md](docs/ADOPTION_PLAN.md) | Plano técnico mínimo de adoção |
-| [docs/AI_SUPPORT_SUGGESTIONS.md](docs/AI_SUPPORT_SUGGESTIONS.md) | Sugestões adicionais para apoio por IA |
-| [docs/CODEGEN.md](docs/CODEGEN.md) | Status e uso do codegen (stub) |
-| [CONTRIBUTING.md](CONTRIBUTING.md) | Guia para novos contribuidores |
-| [examples/README.md](examples/README.md) | Casos de uso reais (IA, microserviços, sistemas críticos) |
+| [[SPEC]] | Especificação técnica completa (gramática EBNF) |
+| [[MVP_PLAN]] | Plano objetivo do MVP |
+| [[ADOPTION_PLAN]] | Plano técnico mínimo de adoção |
+| [[AI_SUPPORT_SUGGESTIONS]] | Sugestões adicionais para apoio por IA |
+| [[CODEGEN]] | Status e uso do codegen (stub) |
+| [[Contributing]] | Guia para novos contribuidores |
+| [[Examples]] | Casos de uso reais (IA, microserviços, sistemas críticos) |
 
 ---
 
