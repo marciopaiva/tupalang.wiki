@@ -19,6 +19,7 @@ fn summarize(article: Text) -> SafeText<!misinformation> {
 
 ## ✅ Comece aqui
 
+- [[GETTING_STARTED]] — primeiros passos
 - [[Examples]] — casos de uso e exemplos práticos
 - [[DEV_ENV]] — ambiente de desenvolvimento
 - [[SPEC]] — especificação técnica completa
@@ -155,6 +156,11 @@ fn main() {
 
 ---
 
+## 🧭 Roadmap
+
+- [[MVP_PLAN]]
+- [[ADOPTION_PLAN]]
+
 ## 🌍 Orgulho Brasileiro, Ambição Global
 
 Tupã é a **primeira linguagem brasileira com ambição global desde Lua** (1993). Mas enquanto Lua focou em *embeddability*, Tupã nasce para resolver os maiores desafios da computação moderna:
@@ -175,7 +181,7 @@ Tupã é a **primeira linguagem brasileira com ambição global desde Lua** (199
 | [[SPEC]] | Especificação técnica completa (gramática EBNF) |
 | [[MVP_PLAN]] | Plano objetivo do MVP |
 | [[ADOPTION_PLAN]] | Plano técnico mínimo de adoção |
-| [[AI_SUPPORT_SUGGESTIONS]] | Sugestões adicionais para apoio por IA |
+| [[DESIGN_NOTES]] | Notas de design e diretrizes para IA |
 | [[CODEGEN]] | Status e uso do codegen (stub) |
 | [[Contributing]] | Guia para novos contribuidores |
 | [[Examples]] | Casos de uso reais (IA, microserviços, sistemas críticos) |

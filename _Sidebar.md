@@ -1,5 +1,6 @@
 ## Start Here
 - [[Home]]
+- [[GETTING_STARTED]]
 - [[Examples]]
 - [[DEV_ENV]]
 
@@ -11,7 +12,9 @@
 ## Plans
 - [[MVP_PLAN]]
 - [[ADOPTION_PLAN]]
-- [[AI_SUPPORT_SUGGESTIONS]]
+
+## Design Notes
+- [[DESIGN_NOTES]]
 
 ## Contribute
 - [[Contributing]]
