@@ -194,6 +194,7 @@ Tupã é a **primeira linguagem brasileira com ambição global desde Lua** (199
 | [[CODEGEN]] | Status e uso do codegen (stub) |
 | [[CHANGELOG]] | Histórico resumido de mudanças |
 | [[RELEASE_CHECKLIST]] | Checklist de release |
+| [[RELEASE_GUIDE]] | Guia de release |
 | [[DIAGNOSTICS_GLOSSARY]] | Glossário de diagnósticos |
 | [[TESTING]] | Guia de testes |
 | [[CI_GUIDE]] | Guia de CI |

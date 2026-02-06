@@ -23,6 +23,7 @@
 - [[ADOPTION_PLAN]]
  - [[CHANGELOG]]
  - [[RELEASE_CHECKLIST]]
+ - [[RELEASE_GUIDE]]
 
 ## Design Notes
 - [[DESIGN_NOTES]]
