@@ -1,4 +1,4 @@
-## Start Here
+## Português
 - [[Home]]
 - [[GETTING_STARTED]]
 - [[Examples]]
@@ -16,6 +16,24 @@
 - [[COMPATIBILITY]]
 - [[PROJECT_OVERVIEW]]
 
+## English
+- [[Home.en|Home (EN)]]
+- [[GETTING_STARTED.en|Getting Started]]
+- [[Examples|Examples]]
+- [[DEV_ENV.en|Dev Env]]
+- [[GLOSSARY.en|Glossary]]
+- [[ARCHITECTURE|Architecture]]
+- [[STYLE_GUIDE|Style Guide]]
+- [[FAQ.en|FAQ]]
+- [[COMMON_ERRORS|Common Errors]]
+- [[ROADMAP|Roadmap]]
+- [[EXAMPLES_GUIDE|Examples Guide]]
+- [[SYNTAX_GLOSSARY|Syntax Glossary]]
+- [[TYPES_GLOSSARY|Types Glossary]]
+- [[ENV_SETUP|Environment Setup]]
+- [[COMPATIBILITY|Compatibility]]
+- [[PROJECT_OVERVIEW|Project Overview]]
+
 ## Reference
 - [[SPEC]]
 - [[DIAGNOSTICS_CHECKLIST]]
@@ -25,10 +43,10 @@
 ## Plans
 - [[MVP_PLAN]]
 - [[ADOPTION_PLAN]]
- - [[CHANGELOG]]
- - [[RELEASE_CHECKLIST]]
- - [[RELEASE_GUIDE]]
- - [[VERSIONING]]
+- [[CHANGELOG]]
+- [[RELEASE_CHECKLIST]]
+- [[RELEASE_GUIDE]]
+- [[VERSIONING]]
 
 ## Design Notes
 - [[DESIGN_NOTES]]
