@@ -18,6 +18,7 @@
 - [[MVP_PLAN]]
 - [[ADOPTION_PLAN]]
  - [[CHANGELOG]]
+ - [[RELEASE_CHECKLIST]]
 
 ## Design Notes
 - [[DESIGN_NOTES]]
