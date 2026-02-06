@@ -27,6 +27,7 @@ fn summarize(article: Text) -> SafeText<!misinformation> {
 - [[ARCHITECTURE]] — visão geral do repositório
 - [[STYLE_GUIDE]] — convenções e padrões
 - [[FAQ]] — dúvidas frequentes
+- [[ROADMAP]] — próximos marcos
 - [[Contributing]] — como contribuir
 
 ## 🌩️ Por que Tupã?
@@ -187,6 +188,7 @@ Tupã é a **primeira linguagem brasileira com ambição global desde Lua** (199
 | [[ADOPTION_PLAN]] | Plano técnico mínimo de adoção |
 | [[DESIGN_NOTES]] | Notas de design e diretrizes para IA |
 | [[CODEGEN]] | Status e uso do codegen (stub) |
+| [[CHANGELOG]] | Histórico resumido de mudanças |
 | [[Contributing]] | Guia para novos contribuidores |
 | [[Examples]] | Casos de uso reais (IA, microserviços, sistemas críticos) |
 

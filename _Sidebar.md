@@ -7,6 +7,7 @@
 - [[ARCHITECTURE]]
 - [[STYLE_GUIDE]]
 - [[FAQ]]
+- [[ROADMAP]]
 
 ## Reference
 - [[SPEC]]
@@ -16,6 +17,7 @@
 ## Plans
 - [[MVP_PLAN]]
 - [[ADOPTION_PLAN]]
+ - [[CHANGELOG]]
 
 ## Design Notes
 - [[DESIGN_NOTES]]
