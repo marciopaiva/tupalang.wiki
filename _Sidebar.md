@@ -3,6 +3,7 @@
 - [[GETTING_STARTED]]
 - [[Examples]]
 - [[DEV_ENV]]
+- [[GLOSSARY]]
 
 ## Reference
 - [[SPEC]]

@@ -23,6 +23,7 @@ fn summarize(article: Text) -> SafeText<!misinformation> {
 - [[Examples]] — casos de uso e exemplos práticos
 - [[DEV_ENV]] — ambiente de desenvolvimento
 - [[SPEC]] — especificação técnica completa
+- [[GLOSSARY]] — termos e definições
 - [[Contributing]] — como contribuir
 
 ## 🌩️ Por que Tupã?
