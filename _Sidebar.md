@@ -12,6 +12,7 @@
 ## Reference
 - [[SPEC]]
 - [[DIAGNOSTICS_CHECKLIST]]
+- [[DIAGNOSTICS_GLOSSARY]]
 - [[CODEGEN]]
 
 ## Plans
