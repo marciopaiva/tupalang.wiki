@@ -11,6 +11,7 @@
 - [[ROADMAP]]
 - [[EXAMPLES_GUIDE]]
 - [[SYNTAX_GLOSSARY]]
+- [[TYPES_GLOSSARY]]
 
 ## Reference
 - [[SPEC]]
