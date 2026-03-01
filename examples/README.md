@@ -7,7 +7,7 @@ Curated examples reflecting the current state of the parser, typechecker, and co
 ## Curation and playground
 
 - Use this folder for curated and stable examples.
-- Use [examples/playground](playground/README.md) for quick tests and experiments.
+- Use [examples/playground](playground/README) for quick tests and experiments.
 
 ## Files
 

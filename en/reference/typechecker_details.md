@@ -51,6 +51,6 @@ graph TD;
 
 ## Useful Links
 
-- [Architecture](../overview/architecture.md)
-- [Diagnostics](diagnostics_checklist.md)
+- [Architecture](../overview/architecture)
+- [Diagnostics](diagnostics_checklist)
 - [SPEC: Types](spec.md#type-system)

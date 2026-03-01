@@ -6,7 +6,7 @@ This document describes the release process with clear, repeatable steps.
 
 ## Step-by-Step
 
-1. Update [CHANGELOG](changelog.md) and the documentation set.
+1. Update [CHANGELOG](changelog) and the documentation set.
 2. Run the test suite:
 
 ```bash

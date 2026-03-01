@@ -10,8 +10,8 @@ Esta documentação é mantida alinhada com a versão em inglês e atualizada à
 
 ## Índice
 
-- [Sumário (PT-BR)](summary.md)
+- [Sumário (PT-BR)](summary)
 
 ## Contribuição
 
-Se quiser ajudar com traduções, siga o fluxo descrito em [Guia de contribuição de docs](guides/docs_contributing.md) e mantenha as versões alinhadas.
+Se quiser ajudar com traduções, siga o fluxo descrito em [Guia de contribuição de docs](guides/docs_contributing) e mantenha as versões alinhadas.

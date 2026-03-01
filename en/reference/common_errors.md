@@ -201,5 +201,5 @@ error[E3001]: invalid constraint 'misinformation' for base type F64
 
 ## References
 
-- [Diagnostics Glossary](diagnostics_glossary.md)
-- [Examples Guide](../guides/examples_guide.md)
+- [Diagnostics Glossary](diagnostics_glossary)
+- [Examples Guide](../guides/examples_guide)

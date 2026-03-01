@@ -24,10 +24,10 @@ tupa run --pipeline=FraudDetection --input=tx.json
 
 5/ 📚 Docs
 
-- [Pipeline Guide](../../guides/pipeline_guide.md)
-- [SPEC](../../reference/spec.md)
-- [Glossary](../../reference/glossary.md)
-- [Architecture](../../overview/architecture.md)
+- [Pipeline Guide](../../guides/pipeline_guide)
+- [SPEC](../../reference/spec)
+- [Glossary](../../reference/glossary)
+- [Architecture](../../overview/architecture)
 
 6/ 🎥 Executable demo
 

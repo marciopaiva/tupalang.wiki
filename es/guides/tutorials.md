@@ -71,7 +71,7 @@ print(sum([1,2,3,4])) // salida: 10
 
 ## 6. Depuración y diagnósticos
 
-- Consulta [docs/common_errors.md](../reference/common_errors.md) para ejemplos de errores.
+- Consulta [docs/common_errors.md](../reference/common_errors) para ejemplos de errores.
 - Usa `cargo test` para ejecutar todas las pruebas.
 
 ---
@@ -79,4 +79,4 @@ print(sum([1,2,3,4])) // salida: 10
 ## 7. Contribuyendo ejemplos
 
 - Agrega nuevos tutoriales en `docs/en/guides/tutorials.md`.
-- Consulta [CONTRIBUTING.md](../../CONTRIBUTING.md) para las guías.
+- Consulta [CONTRIBUTING.md](../../CONTRIBUTING) para las guías.

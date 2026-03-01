@@ -202,5 +202,5 @@ error[E3001]: invalid constraint 'misinformation' for base type F64
 
 ## Referências
 
-- [Glossário de Diagnósticos](diagnostics_glossary.md)
-- [Guia de Exemplos](../guides/examples_guide.md)
+- [Glossário de Diagnósticos](diagnostics_glossary)
+- [Guia de Exemplos](../guides/examples_guide)

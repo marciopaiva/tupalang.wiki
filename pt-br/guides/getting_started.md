@@ -46,6 +46,6 @@ cargo test -p tupa-cli --test cli_golden
 
 ## Próximos passos
 
-- Leia a [SPEC](spec.md)
-- Explore [Exemplos](../examples/README.md)
-- Configure o ambiente em [Ambiente de desenvolvimento](dev_env.md)
+- Leia a [SPEC](spec)
+- Explore [Exemplos](../examples/README)
+- Configure o ambiente em [Ambiente de desenvolvimento](dev_env)

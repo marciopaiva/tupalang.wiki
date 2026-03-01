@@ -71,7 +71,7 @@ print(sum([1, 2, 3, 4])) // output: 10
 
 ## 6. Debugging and Diagnostics
 
-- See [Common Errors](../reference/common_errors.md) for error examples.
+- See [Common Errors](../reference/common_errors) for error examples.
 - Use `cargo test` to run all tests.
 
 ---
@@ -79,4 +79,4 @@ print(sum([1, 2, 3, 4])) // output: 10
 ## 7. Contributing Examples
 
 - Add new tutorials to `docs/en/guides/tutorials.md`.
-- See [CONTRIBUTING.md](../../CONTRIBUTING.md) for guidelines.
+- See [CONTRIBUTING.md](../../CONTRIBUTING) for guidelines.

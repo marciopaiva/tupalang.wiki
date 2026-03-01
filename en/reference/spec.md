@@ -168,7 +168,7 @@ hello("Tupã")
 | `let inc: fn(i64)->i64 = |x| x+1` | `inc = lambda x: x+1` | `let inc = |x: i64| x+1;` |
 | `print("Hello, " + name)` | `print("Hello, " + name)` | `println!("Hello, {}", name);` |
 
-See more examples in [Examples Guide](../guides/examples_guide.md) and [examples/README.md](../../examples/README.md).
+See more examples in [Examples Guide](../guides/examples_guide) and [examples/README.md](../../examples/README).
 ```
 
 #### 3.2.3 Enum Types (generics)

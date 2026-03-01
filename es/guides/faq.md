@@ -17,15 +17,15 @@ Gobernanza y determinismo para pipelines de IA en sistemas críticos, con seguri
 
 ### 3) ¿Cómo puedo contribuir?
 
-Consulta [CONTRIBUTING.md](../../CONTRIBUTING.md) y abre una issue con contexto.
+Consulta [CONTRIBUTING.md](../../CONTRIBUTING) y abre una issue con contexto.
 
 ### 4) ¿Dónde puedo encontrar ejemplos?
 
-En [examples](../../examples/README.md).
+En [examples](../../examples/README).
 
 ### 4.1) ¿Hay ejemplos de safe/alineación?
 
-Sí. Mira los ejemplos `safe_*` en [examples](../../examples/README.md).
+Sí. Mira los ejemplos `safe_*` en [examples](../../examples/README).
 
 ### 5) ¿Qué son los tipos `Safe<T, ...>`?
 
@@ -33,12 +33,12 @@ Tipos con restricciones probadas en tiempo de compilación, por ejemplo `Safe<f6
 
 ### 6) ¿Cómo ejecuto el CLI?
 
-Usa `cargo run -p tupa-cli -- <command>` y revisa [docs/getting_started.md](getting_started.md).
+Usa `cargo run -p tupa-cli -- <command>` y revisa [docs/getting_started.md](getting_started).
 
 ### 7) ¿Hay una hoja de ruta?
 
 Sí, están en desarrollo.
-Ver [Plan MVP](../overview/mvp_plan.md) y [Plan de adopción](../governance/adoption_plan.md).
+Ver [Plan MVP](../overview/mvp_plan) y [Plan de adopción](../governance/adoption_plan).
 
 ### 8) ¿Puedo proponer cambios a la spec?
 
@@ -54,12 +54,12 @@ El objetivo es un rendimiento predecible, cercano a Rust/C para código crítico
 
 ### 11) ¿Cómo depuro u obtengo diagnósticos detallados?
 
-Consulta [docs/diagnostics_checklist.md](../reference/diagnostics_checklist.md) y [docs/common_errors.md](../reference/common_errors.md) para ejemplos de mensajes y consejos.
+Consulta [docs/diagnostics_checklist.md](../reference/diagnostics_checklist) y [docs/common_errors.md](../reference/common_errors) para ejemplos de mensajes y consejos.
 
 ### 12) ¿Hay consejos de uso o buenas prácticas?
 
-Consulta [docs/README.md](../index.md) para enlaces rápidos.
+Consulta [docs/README.md](../index) para enlaces rápidos.
 
 ### 13) ¿Cómo contribuyo con ejemplos o documentación?
 
-Consulta [CONTRIBUTING.md](../../CONTRIBUTING.md) y [docs/docs_contributing.md](docs_contributing.md).
+Consulta [CONTRIBUTING.md](../../CONTRIBUTING) y [docs/docs_contributing.md](docs_contributing).

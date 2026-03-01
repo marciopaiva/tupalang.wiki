@@ -51,5 +51,5 @@ graph TD;
 
 ## Enlaces útiles
 
-- [Arquitectura](../overview/architecture.md)
-- [Diagnósticos](diagnostics_checklist.md)
+- [Arquitectura](../overview/architecture)
+- [Diagnósticos](diagnostics_checklist)

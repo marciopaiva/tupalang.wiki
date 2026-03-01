@@ -2,4 +2,4 @@
 
 ## Purpose
 
-This content is consolidated into the [Documentation Index](../index.md).
+This content is consolidated into the [Documentation Index](../index).

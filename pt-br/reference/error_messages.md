@@ -89,7 +89,7 @@ error[E3001]: invalid constraint 'misinformation' for base type F64
 
 ## Referências
 
-- [Glossário de Diagnósticos](diagnostics_glossary.md)
-- [Checklist de Diagnósticos](diagnostics_checklist.md)
+- [Glossário de Diagnósticos](diagnostics_glossary)
+- [Checklist de Diagnósticos](diagnostics_checklist)
 - [invalid_safe_misinformation.tp](../examples/invalid_safe_misinformation.tp)
 - [invalid_safe_misinformation_base.tp](../examples/invalid_safe_misinformation_base.tp)

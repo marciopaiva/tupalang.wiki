@@ -6,10 +6,10 @@ This document defines the release milestones from v0.4.x up to v1.0, aligned wit
 
 ## References
 
-- [Roadmap](roadmap.md)
-- [Adoption Plan](adoption_plan.md)
-- [Versioning Guide](versioning.md)
-- [Changelog](changelog.md)
+- [Roadmap](roadmap)
+- [Adoption Plan](adoption_plan)
+- [Versioning Guide](versioning)
+- [Changelog](changelog)
 
 ## Baseline (current)
 

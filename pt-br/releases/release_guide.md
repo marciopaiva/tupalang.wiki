@@ -6,7 +6,7 @@ Descrever o processo de release com passos claros e repetíveis.
 
 ## Passo a passo
 
-1. Atualize [CHANGELOG](changelog.md) e index.md.
+1. Atualize [CHANGELOG](changelog) e index.md.
 2. Rode a suíte de testes:
 
 ```bash

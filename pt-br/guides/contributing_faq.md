@@ -20,7 +20,7 @@ Use `[RFC]` no título da issue.
 
 ### 4) Quais testes devo rodar?
 
-Veja o [Guia de testes](testing.md).
+Veja o [Guia de testes](testing).
 
 ### 5) Posso mudar a SPEC?
 

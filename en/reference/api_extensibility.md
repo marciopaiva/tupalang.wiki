@@ -46,6 +46,6 @@ let wasm = tupa_backend_wasm::emit(&ir)?;
 
 ## Useful Links
 
-- [Architecture](../overview/architecture.md)
-- [Codegen](codegen.md)
-- [Contribution](../../CONTRIBUTING.md)
+- [Architecture](../overview/architecture)
+- [Codegen](codegen)
+- [Contribution](../../CONTRIBUTING)

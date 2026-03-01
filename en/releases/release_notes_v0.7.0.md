@@ -18,10 +18,10 @@ tupa run --pipeline=FraudDetection --input=tx.json
 
 ## Links
 
-- Pipeline guide: [Pipeline Guide](../guides/pipeline_guide.md)
-- ExecutionPlan schema: [ExecutionPlan Schema](../reference/execution_plan_schema.md)
-- Hybrid backend and codegen: [Codegen](../reference/codegen.md)
-- Effect system: [Effect System](../reference/effect_system.md)
+- Pipeline guide: [Pipeline Guide](../guides/pipeline_guide)
+- ExecutionPlan schema: [ExecutionPlan Schema](../reference/execution_plan_schema)
+- Hybrid backend and codegen: [Codegen](../reference/codegen)
+- Effect system: [Effect System](../reference/effect_system)
 
 ## Success Metrics (Targets)
 

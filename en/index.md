@@ -8,8 +8,8 @@ Everything needed to learn, build, and ship with Tupã — from the quick start 
 
 English is the canonical source. Translations:
 
-- PT‑BR: [docs/pt-br](../pt-br/index.md)
-- ES: [docs/es](../es/index.md)
+- PT‑BR: [docs/pt-br](../pt-br/index)
+- ES: [docs/es](../es/index)
 
 ## Single Source of Truth
 
@@ -17,27 +17,27 @@ Wiki pages mirror this directory (`docs/`). Avoid manual edits in the wiki.
 
 ## For Users
 
-- [Quick Start](guides/getting_started.md)
-- [Examples](../../examples/README.md) • [Safe examples](../../examples/README.md#files)
-- [SPEC](reference/spec.md) • [Glossary](reference/glossary.md)
-- [Examples Guide](guides/examples_guide.md) • [Tutorials](guides/tutorials.md)
-- [Environment Setup](guides/env_setup.md) • [Compatibility](reference/compatibility.md)
-- [FAQ](guides/faq.md) • [Pipeline Guide](guides/pipeline_guide.md)
+- [Quick Start](guides/getting_started)
+- [Examples](../../examples/README) • [Safe examples](../../examples/README.md#files)
+- [SPEC](reference/spec) • [Glossary](reference/glossary)
+- [Examples Guide](guides/examples_guide) • [Tutorials](guides/tutorials)
+- [Environment Setup](guides/env_setup) • [Compatibility](reference/compatibility)
+- [FAQ](guides/faq) • [Pipeline Guide](guides/pipeline_guide)
 
 ## New Contributors
 
-- [Architecture](overview/architecture.md)
-- [Style Guide](guides/style_guide.md)
-- [Docs Contribution Guide](guides/docs_contributing.md)
-- [CI Guide](guides/ci_guide.md)
-- [Contributions FAQ](guides/contributing_faq.md)
+- [Architecture](overview/architecture)
+- [Style Guide](guides/style_guide)
+- [Docs Contribution Guide](guides/docs_contributing)
+- [CI Guide](guides/ci_guide)
+- [Contributions FAQ](guides/contributing_faq)
 
 ## Contributors
 
-- [How to Contribute](../../CONTRIBUTING.md) • [Code of Conduct](../../CODE_OF_CONDUCT.md)
-- [Dev Environment](guides/dev_env.md) • [Testing](guides/testing.md)
-- [Diagnostics: Checklist](reference/diagnostics_checklist.md) • [Glossary](reference/diagnostics_glossary.md)
+- [How to Contribute](../../CONTRIBUTING) • [Code of Conduct](../../CODE_OF_CONDUCT)
+- [Dev Environment](guides/dev_env) • [Testing](guides/testing)
+- [Diagnostics: Checklist](reference/diagnostics_checklist) • [Glossary](reference/diagnostics_glossary)
 
 ## Internals & Planning
 
-- Releases: [Changelog](releases/changelog.md) • [Plan](releases/release_plan.md) • [Guide](releases/release_guide.md)
+- Releases: [Changelog](releases/changelog) • [Plan](releases/release_plan) • [Guide](releases/release_guide)

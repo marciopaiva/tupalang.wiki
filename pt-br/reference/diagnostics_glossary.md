@@ -68,4 +68,4 @@ Emitido quando uma variável é declarada e não é usada.
 
 ## Referências
 
-- [Checklist de Diagnósticos](diagnostics_checklist.md)
+- [Checklist de Diagnósticos](diagnostics_checklist)

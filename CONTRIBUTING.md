@@ -8,7 +8,7 @@ Thank you for considering contributing to the Tupã project.
 
 ## Getting started
 
-1. Check [README.md](README.md) for the overview.
+1. Check [README.md](README) for the overview.
 2. Open an issue describing the proposal or problem.
 3. Fork and create a branch from main.
 

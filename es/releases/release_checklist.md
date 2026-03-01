@@ -6,8 +6,8 @@ Garantizar consistencia y calidad antes de publicar un release.
 
 ## Checklist
 
-- [ ] Actualiza [CHANGELOG](changelog.md)
-- [ ] Actualiza [INDEX](index.md)
+- [ ] Actualiza [CHANGELOG](changelog)
+- [ ] Actualiza [INDEX](index)
 - [ ] Ejecuta `cargo test`
 - [ ] Ejecuta `markdownlint "**/*.md"`
 - [ ] Valida los ejemplos principales en `examples/`

@@ -24,7 +24,7 @@ source "$HOME/.cargo/env"
 
 ## Windows (WSL)
 
-Siga o guia em [Ambiente de desenvolvimento](dev_env.md).
+Siga o guia em [Ambiente de desenvolvimento](dev_env).
 
 ## Verificação
 

@@ -6,10 +6,10 @@ Definir los hitos de lanzamiento desde v0.4.x hasta v1.0, alineados con la hoja 
 
 ## Referencias
 
-- [Hoja de ruta](roadmap.md)
-- [Plan de adopción](../governance/adoption_plan.md)
-- [Guía de versionado](versioning.md)
-- [Changelog](changelog.md)
+- [Hoja de ruta](roadmap)
+- [Plan de adopción](../governance/adoption_plan)
+- [Guía de versionado](versioning)
+- [Changelog](changelog)
 
 ## Base (actual)
 
