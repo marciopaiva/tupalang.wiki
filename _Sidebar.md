@@ -1,64 +1,11 @@
-## Português
-- [[Home]]
-- [[GETTING_STARTED]]
-- [[Examples]]
-- [[DEV_ENV]]
-- [[GLOSSARY]]
-- [[ARCHITECTURE]]
-- [[STYLE_GUIDE]]
-- [[FAQ]]
-- [[COMMON_ERRORS]]
-- [[ROADMAP]]
-- [[EXAMPLES_GUIDE]]
-- [[SYNTAX_GLOSSARY]]
-- [[TYPES_GLOSSARY]]
-- [[ENV_SETUP]]
-- [[COMPATIBILITY]]
-- [[PROJECT_OVERVIEW]]
+## Documentation
 
-## English
-- [[Home.en|Home (EN)]]
-- [[GETTING_STARTED.en|Getting Started]]
-- [[Examples|Examples]]
-- [[DEV_ENV.en|Dev Env]]
-- [[GLOSSARY.en|Glossary]]
-- [[ARCHITECTURE|Architecture]]
-- [[STYLE_GUIDE|Style Guide]]
-- [[FAQ.en|FAQ]]
-- [[COMMON_ERRORS|Common Errors]]
-- [[ROADMAP|Roadmap]]
-- [[EXAMPLES_GUIDE|Examples Guide]]
-- [[SYNTAX_GLOSSARY|Syntax Glossary]]
-- [[TYPES_GLOSSARY|Types Glossary]]
-- [[ENV_SETUP|Environment Setup]]
-- [[COMPATIBILITY|Compatibility]]
-- [[PROJECT_OVERVIEW|Project Overview]]
+- [English](en/index)
+- [Português](pt-br/index)
+- [Español](es/index)
 
-## Reference
-- [[SPEC]]
-- [[DIAGNOSTICS_CHECKLIST]]
-- [[DIAGNOSTICS_GLOSSARY]]
-- [[CODEGEN]]
-- [[AUDIT_ENGINE]]
+## Project
 
-## Plans
-- [[MVP_PLAN]]
-- [[ADOPTION_PLAN]]
-- [[CHANGELOG]]
-- [[RELEASE_CHECKLIST]]
-- [[RELEASE_GUIDE]]
-- [[VERSIONING]]
-
-## Design Notes
-- [[DESIGN_NOTES]]
-
-## Contribute
-- [[Contributing]]
-- [[Code-of-Conduct]]
-- [[DOCS_CONTRIBUTING]]
-- [[TESTING]]
-- [[CI_GUIDE]]
-- [[ERROR_MESSAGES]]
-- [[GOVERNANCE]]
-- [[CONTRIBUTING_FAQ]]
-- [[ISSUES_GUIDE]]
+- [Contributing](CONTRIBUTING)
+- [Code of Conduct](CODE_OF_CONDUCT)
+- [Examples](examples/README)
